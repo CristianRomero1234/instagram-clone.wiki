@@ -10,7 +10,7 @@
 7. Create tag v&lt;version&gt; from branch "Development".
 8. Pull Request named v&lt;version&gt; from branch "Development" to branch "main".
 
-## To Do:
+## Road Map:
 * Fetch from jsonplacheholder API. &lt;-- version alpha-3.0 !!!
 * Style UI to resemble a placeholder Instagram &lt;-- version aplha-4.0
 * Create data for populating placeholder posts &lt;-- version alpha-4.1
@@ -29,7 +29,7 @@
 * Integrate "Single Story" and vertical scroll views with "Stories Component" &lt;-- version 1.4
 * Implement media query styles &lt;-- version 1.4.10
 * Solve UI look and feel &lt;-- version 1.4.15
-* End of Life changes &lt;-- version 1.4.20
+* End of Life commits (Documentation) &lt;-- version 1.4.20
 
 
 
