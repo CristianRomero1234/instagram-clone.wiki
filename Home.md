@@ -10,5 +10,27 @@
 7. Create tag v&lt;version&gt; from branch "Development".
 8. Pull Request named v&lt;version&gt; from branch "Development" to branch "main".
 
+## To Do:
+* Fetch from jsonplacheholder API. &lt;-- version alpha-3.0 !!!
+* Style UI to resemble a placeholder Instagram &lt;-- version aplha-4.0
+* Create data for populating placeholder posts &lt;-- version alpha-4.1
+* Implement populating posts with data &lt;-- version alpha-4.20
+* Implement "Stories Component" as carrousel of place holders &lt;-- version 1.0
+* Create "Search view" &lt;-- version 1.1b1
+* Integrate "Search View" to "Search icon" in "bottomNav" &lt;-- version 1.1
+* Create data for populating placeholder "reels" &lt;-- version 1.2b1
+* Create "Single reel view" &lt;-- 1.2b2
+* Create "reels view" &lt;-- version 1.2b3
+* Integrate "reels view" with "reels Icon" in "bottomNavbar" &lt;-- version 1.2
+* Create "User Profile view" &lt;-- version 1.3b1
+* Integrate "User Profile view" with "user Icon" in "bottomNavBar" &lt;-- version 1.3
+* Create "Single Story" view &lt;-- version 1.4b1
+* Implement vertical scroll of "Single Story" &lt-- version 1.4b2
+* Integrate "Single Story" and vertical scroll views with "Stories Component" &lt;-- version 1.4
+* Implement media query styles &lt;-- version 1.4.10
+* Solve UI look and feel &lt;-- version 1.4.15
+* End of Life changes &lt;-- version 1.4.20
+
+
 
 
