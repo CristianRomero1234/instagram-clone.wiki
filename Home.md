@@ -1,5 +1,9 @@
 # instagram-clone wiki!
 
+## Release notes:
+* valpha-3.0
+* valpha-4.0
+
 ## Repo management rules from alpha-2.0 onwards:
 1. After deciding on the development of a new feature, create a new branch with the name of the feature prefixed with Development-<FeatureName>.
 2. Checkout Development-&lt;FeatureName&gt; locally.
