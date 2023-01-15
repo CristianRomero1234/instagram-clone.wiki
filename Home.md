@@ -1,8 +1,9 @@
 # instagram-clone wiki!
 
 ## Release notes:
-* valpha-3.0
-* valpha-4.0
+* valpha-4.0 (tag, currently displayed in main branch)
+* valpha-3.0 (tag)
+* valpha2.0 (tag)
 
 ## Repo management rules from alpha-2.0 onwards:
 1. After deciding on the development of a new feature, create a new branch with the name of the feature prefixed with Development-<FeatureName>.
@@ -15,8 +16,8 @@
 8. Pull Request named v&lt;version&gt; from branch "Development" to branch "main".
 
 ## Road Map:
-* Fetch from jsonplacheholder API. &lt;-- version alpha-3.0 !!!
-* Style UI to resemble a placeholder Instagram &lt;-- version aplha-4.0
+* Fetch from jsonplacheholder API. &lt;-- version alpha-3.0 (tag)
+* Style UI to resemble a placeholder Instagram &lt;-- version aplha-4.0 (tag, currently displayed in main branch)
 * Create data for populating placeholder posts &lt;-- version alpha-4.1
 * Implement populating posts with data &lt;-- version alpha-4.20
 * Implement "Stories Component" as carrousel of place holders &lt;-- version 1.0
@@ -34,7 +35,4 @@
 * Implement media query styles &lt;-- version 1.4.10
 * Solve UI look and feel &lt;-- version 1.4.15
 * End of Life commits (Documentation) &lt;-- version 1.4.20
-
-
-
 
