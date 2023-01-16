@@ -1,9 +1,19 @@
 # instagram-clone wiki!
 
+
 ## Release notes:
 * valpha-4.0 (tag, currently displayed in main branch)
 * valpha-3.0 (tag)
 * valpha2.0 (tag)
+
+## Currently in development:
+* version alpha-4.1 : using as db --> https://my-json-server.typicode.com/CristianRomero1234/instagramDb/<posts>/<1>
+Gather data for 10 posts: 
+10 images
+10 captions
+10 users
+
+* version alpha-4.1.0.1: update font and display of text to achieve better UI
 
 ## Repo management rules from alpha-2.0 onwards:
 1. After deciding on the development of a new feature, create a new branch with the name of the feature prefixed with Development-<FeatureName>.
